@@ -1,1 +1,2 @@
-Hello Git
+Hello Git.
+This was written on Github
